@@ -1,0 +1,30 @@
+body{
+     font-family: sans-serif;
+}
+form{
+    align-content: center;
+}
+.form-group{
+    padding:10px;
+    margin: 15px;
+}
+
+#submit:hover{
+background-color: pink;
+}
+
+@media only screen and (min-width: 600px) {
+    width:100%;
+}
+@media only screen and (min-width: 992px){
+    width:500px;
+}
+form{
+
+}
+
+footer{
+    background-color: pink;
+    padding:10px;
+    text-align:center;
+}
